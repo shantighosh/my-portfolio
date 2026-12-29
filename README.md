@@ -1,16 +1,53 @@
-# React + Vite
+# Shanti Ghosh – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio! I am Shanti Ghosh, a B.Tech Computer Science and Engineering student specializing in Data Science at Brainware University.
 
-Currently, two official plugins are available:
+This portfolio showcases my skills, academic background, projects, and experience in software development and data science.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
 
-## React Compiler
+- **Name:** Shanti Ghosh
+- **Education:** B.Tech in CSE – Data Science
+- **University:** Brainware University
+- **Graduation:** 2027
+- **Interests:** Software Development, Artificial Intelligence, Machine Learning and Data Science
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technical Skills
 
-## Expanding the Oxlint configuration
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express.js
+- **Programming:** Python
+- **Database:** SQL
+- **Data Science:** NumPy, Pandas, Machine Learning
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Featured Projects
+
+### 1. Restaurant Table Seat Booking System
+A restaurant application developed using the MERN stack.
+
+GitHub: https://github.com/shantighosh/restaurant-app
+
+### 2. Trustworthy AI Smart Travel Planner
+An AI-based travel recommendation system focused on explainability, fairness and trustworthy recommendations.
+
+GitHub: https://github.com/shantighosh/Trustworthy-AI-Travel-Planner
+
+### 3. DevMate AI
+An AI-powered code review and development assistance application.
+
+GitHub: https://github.com/shantighosh/devmate-ai
+
+## Education
+
+**B.Tech – Computer Science and Engineering (Data Science)**  
+Brainware University | 2023–2027
+
+## Connect With Me
+
+- **GitHub:** https://github.com/shantighosh
+- **LinkedIn:** https://www.linkedin.com/in/shanti-ghosh-4a1566359/
+- **Email:** shantighosh52111@gmail.com
+
+---
+
+Thank you for visiting my portfolio!
